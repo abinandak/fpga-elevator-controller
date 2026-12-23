@@ -33,5 +33,4 @@ Vivado 2025.2, Arduino IDE, Blynk
 2. Copy `secrets.example.h` to `secrets.h` in the sketch folder and fill in your details.
 3. Upload the sketch to the ESP32.
 
-## Team
-Add team members' names here.
+
